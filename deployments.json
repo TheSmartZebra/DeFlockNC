@@ -1,6 +1,6 @@
 {
   "_comment": "Single source of truth for NC Flock/ALPR deployments. Both the Cameras page table and the Near You tool render from this file. Edit here and both update. status = active | fight (being decided) | dropped. county = NC county name without the word 'County'.",
-  "updated": "2026-09-17",
+  "updated": "2026-12-13",
   "communities": [
     {
       "place": "Raleigh",
@@ -21,7 +21,7 @@
       "county": "Mecklenburg",
       "cameras": "Citywide network",
       "status": "active",
-      "note": "Legal claims tied to wrongful plate-reader stops (Jasmine Horne); the CMPD-area network reaches the Matthews suburbs."
+      "note": "Legal claims tied to wrongful plate-reader stops (Jasmine Horne). In Nov 2026 the city put out a request for proposals to replace its plate-reader system; any new contract needs a City Council vote."
     },
     {
       "place": "Fayetteville",
@@ -52,6 +52,20 @@
       "note": "Campus cameras searched 1.39M times in 3 months by 3,487 agencies, mostly out of state."
     },
     {
+      "place": "Cornelius",
+      "county": "Mecklenburg",
+      "cameras": "10 (new, $30K/yr)",
+      "status": "active",
+      "note": "Town Board unanimously approved a 12-month, $30K Flock contract on Dec 7, 2026 for 10 readers at major intersections and town entrances. The contract does not auto-renew -- residents can push to let it lapse."
+    },
+    {
+      "place": "UNC Charlotte",
+      "county": "Mecklenburg",
+      "cameras": "Campus network",
+      "status": "active",
+      "note": "Out-of-state agencies searched the campus network 183,000+ times in 3 months (Houston PD most of all). After a WBTV investigation the university limited access to agencies in contiguous states (Oct 2026)."
+    },
+    {
       "place": "Madison County",
       "county": "Madison",
       "cameras": "17 -> 12 (~$30K/yr)",
@@ -63,7 +77,7 @@
       "county": "New Hanover",
       "cameras": "36 -> removed",
       "status": "dropped",
-      "note": "Commissioners terminated the ~$219K Sheriff's contract on Sept 8, 2026, deactivating 36 county-owned cameras. DeFlock ILM organized residents against it.",
+      "note": "Commissioners voted 4-0 on Sept 8, 2026 to terminate the ~$219K Sheriff's contract covering 36 county-owned cameras. Poles were still up in November; crews were seen bagging cameras. DeFlock ILM organized residents against it.",
       "link": "https://deflockilm.org/",
       "linkText": "DeFlock ILM"
     },
@@ -84,9 +98,9 @@
     {
       "place": "Apex",
       "county": "Wake",
-      "cameras": "~10 (expires Jan 2027)",
+      "cameras": "~10 (expires Jan 31, 2027)",
       "status": "fight",
-      "note": "DeFlock Apex pushing to block renewal; records show data shared with ~1,000 agencies.",
+      "note": "Contract expires Jan 31, 2027. After pressure from DeFlock Apex, police cut retention to 7 days and limited sharing to NC and bordering states; on Dec 3, 2026 a council committee sent the program to the full council for review ahead of the renewal decision. Records showed data had been shared with ~1,000 agencies.",
       "link": "https://deflockapex.org/",
       "linkText": "DeFlock Apex"
     },
@@ -123,7 +137,7 @@
       "county": "Orange",
       "cameras": "~23",
       "status": "active",
-      "note": "Campus contract signed 2026; data-sharing concerns raised."
+      "note": "Campus contract signed 2026; turned off national data sharing in Oct 2026. A new UNC System rule (effective Dec 1, 2026) caps routine retention at 30 days and requires audits."
     },
     {
       "place": "Lenoir County",
@@ -140,18 +154,11 @@
       "note": "Uses the non-Flock 'Plate Ranger' ALPR vendor."
     },
     {
-      "place": "Brunswick County",
-      "county": "Brunswick",
-      "cameras": "Countywide",
-      "status": "active",
-      "note": "Sheriff's countywide network in the Cape Fear region."
-    },
-    {
       "place": "Pender County",
       "county": "Pender",
       "cameras": "Multiple",
       "status": "active",
-      "note": "Deployment includes cameras placed on private property."
+      "note": "Sheriff's Office leases ~8 Flock cameras, including some on private property. The Pender town of Atkinson banned ALPRs outright in Oct 2026."
     },
     {
       "place": "Columbus County",
@@ -180,6 +187,13 @@
       "cameras": "8",
       "status": "fight",
       "note": "Council called the program \"too intrusive\" (2026)."
+    },
+    {
+      "place": "Brunswick County",
+      "county": "Brunswick",
+      "cameras": "8 -> ending (~$25K/yr)",
+      "status": "dropped",
+      "note": "Commissioners voted 3-2 on Dec 7, 2026 to terminate the Sheriff's ~$25K/yr Flock contract covering 8 plate readers; a shut-off date wasn't announced. Eight non-Flock Condor PTZ cameras remain."
     },
     {
       "place": "Asheville",
@@ -243,6 +257,15 @@
       "cameras": "Removed",
       "status": "dropped",
       "note": "County voted to pull its own cameras (2026)."
+    },
+    {
+      "place": "Atkinson",
+      "county": "Pender",
+      "cameras": "Banned",
+      "status": "dropped",
+      "note": "First town in NC to ban automated license plate readers outright: an Oct 1, 2026 ordinance bars ALPR cameras within town limits, citing the Fourth Amendment. DeFlock ILM urged the board to pass it.",
+      "link": "https://deflockilm.org/atkinson-first-nc-flock-ban/",
+      "linkText": "DeFlock ILM"
     }
   ]
 }

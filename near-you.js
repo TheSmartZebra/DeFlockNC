@@ -74,7 +74,7 @@
       html += '<div class="card" style="border-color:#FF5A1F66;margin-bottom:18px;">' +
         '<div class="kicker" style="margin-bottom:8px;">' + esc(county).toUpperCase() + ' COUNTY' + (town ? ' · ' + esc(town).toUpperCase() : '') + '</div>' +
         '<div style="font-size:22px;font-weight:900;margin-bottom:8px;">' + meta.head + '</div>' +
-        '<p class="muted" style="margin:0;font-size:14.5px;line-height:1.6;">' + meta.verdict + ' No NC town has passed an outright ban yet — "dropped" means the community cancelled or removed its cameras.</p></div>';
+        '<p class="muted" style="margin:0;font-size:14.5px;line-height:1.6;">' + meta.verdict + ' "Dropped" means the community cancelled or removed its cameras. Atkinson (Pender County) went further and became the first NC town to ban plate readers outright (Oct 2026).</p></div>';
       html += '<div class="grid g2" style="margin-bottom:18px;">';
       matches.forEach(function (c) { html += communityCard(c, townMatch.indexOf(c) !== -1); });
       html += '</div>';

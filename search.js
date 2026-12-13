@@ -12,6 +12,7 @@
     { u: 'materials.html', t: 'Materials — Posters, Flyers & Stickers' },
     { u: 'contact.html', t: 'Contact' },
     { u: 'near-you.html', t: 'Near You — Flock Status & Meetings in Your County' },
+    { u: 'flockwatch.html', t: 'FLOCKWATCH — An Interactive Surveillance Demonstration' },
     { u: 'article-granville.html', t: 'Granville County Sheriff Expresses Concern Over Flock Cameras' },
     { u: 'article-ncshp.html', t: 'Dishonesty & Lack of Transparency from the NC State Highway Patrol Office' },
     { u: 'article-creedmoor.html', t: 'Mass Surveillance in Creedmoor' }
