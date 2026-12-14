@@ -12,3 +12,7 @@ Static website for DeFlock NC, a volunteer campaign against automated license pl
 There is no build step. Open `index.html` in a browser or run `python3 -m http.server` to preview locally. The JSON fetches need a server; they don't work from `file://`.
 
 Note: `cameras.html` uses CRLF line endings. Keep them when you edit it.
+
+## News page
+
+`news.html` is a single feed, newest first, grouped under month headings (`<h3 class="month" id="m-YYYY-MM">`). Add a new story at the top of its month. If it starts a new month, add a heading and a link in the "Jump to" bar. Our own articles get `class="card newsrow own" data-kind="own"`; outside coverage uses `data-kind="press"`. The homepage "Latest news" box automatically shows the first four stories in the feed.

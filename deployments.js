@@ -10,6 +10,7 @@
     fight:   { cls: 'tag-fight',   label: 'Being decided' },
     dropped: { cls: 'tag-dropped', label: 'Dropped' }
   };
+  function showUpdated(d){var el=document.querySelectorAll('[data-tracker-updated]');if(!d||!el.length)return;var p=String(d).split('-');var t=new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});el.forEach(function(e){e.textContent='Tracker last updated '+t+'.';});}
   var RANK = { fight: 0, active: 1, dropped: 2 };
 
   function esc(s) {
@@ -21,6 +22,7 @@
   fetch('deployments.json?t=' + Math.floor(Date.now() / 300000))
     .then(function (r) { return r.json(); })
     .then(function (data) {
+      showUpdated(data.updated);
       var list = (data.communities || []).slice().sort(function (a, b) {
         return (RANK[a.status] - RANK[b.status]);
       });

@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/favicon-64.png">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
@@ -32,13 +32,13 @@
   </a>
   <nav class="navlinks">
     <a href="index.html">Home</a>
-    <a href="cameras.html">The Cameras</a>
-    <a href="who-runs-nc.html">Who Runs NC</a>
     <a href="news.html" class="active">News</a>
+    <a href="near-you.html">Near You</a>
+    <a href="cameras.html">The Cameras</a>
     <a href="faq.html">FAQ</a>
+    <a href="who-runs-nc.html">Who Runs NC</a>
     <a href="take-action.html">Take Action</a>
     <a href="materials.html">Materials</a>
-    <a href="near-you.html">Near You</a>
     <a href="flockwatch.html">FLOCKWATCH</a>
   </nav>
   <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" onclick="var n=this.closest('.nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">
@@ -53,245 +53,265 @@
 <section class="wrap page-head">
   <div class="eyebrow" style="margin-bottom:20px;">NEWS &amp; UPDATES</div>
   <h1 style="font-size:46px;font-weight:900;text-transform:uppercase;margin:0 0 18px;line-height:1.05;">The latest on Flock in North Carolina</h1>
-  <p class="lead">A running feed of DeFlock NC's own reporting and the North Carolina coverage we're tracking. Seen something in your town? <a href="contact.html">Get in touch</a>.</p>
+  <p class="lead">Everything we're tracking on Flock in North Carolina, in one feed with the newest first: our own reporting and the coverage from NC outlets. Seen something in your town? <a href="contact.html">Send us a tip</a>.</p>
 </section>
 
 <div class="hairline"></div>
 
-<!-- ===== OUR REPORTING ===== -->
-<section class="wrap section">
-  <div class="kicker" style="margin-bottom:10px;">DEFLOCK NC REPORTING</div>
-  <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 28px;">Our investigations</h2>
-  <div class="grid g3">
-
-    <a class="card" href="article-granville.html" style="padding:0;overflow:hidden;display:block;color:var(--ink);">
-      <img src="assets/news/granville.svg" alt="DeFlock NC — Granville County Sheriff raises concern" loading="lazy" style="width:100%;display:block;border-bottom:1px solid var(--border2);">
-      <div style="padding:22px 24px 24px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-          <span class="tag tag-fight">DEFLOCK NC</span><span class="dim" style="font-size:12px;">Jul 10, 2026</span>
-        </div>
-        <h3 style="font-size:19px;font-weight:800;line-height:1.25;margin:0 0 10px;">Granville County Sheriff expresses concern over Flock cameras</h3>
-        <p class="muted" style="font-size:14px;line-height:1.6;margin:0;">Faced with a proposal to add 10 Flock cameras across the county, Sheriff Robert Fountain raised concerns and asked that the item be pulled from the agenda for community discussion — a rare public note of caution from a sitting NC sheriff.</p>
-        <p style="margin:12px 0 0;font-weight:700;font-size:14px;color:var(--orange);">Read the full article →</p>
-      </div>
-    </a>
-
-    <a class="card" href="article-ncshp.html" style="padding:0;overflow:hidden;display:block;color:var(--ink);">
-      <img src="assets/news/ncshp.svg" alt="DeFlock NC — NC State Highway Patrol transparency" loading="lazy" style="width:100%;display:block;border-bottom:1px solid var(--border2);">
-      <div style="padding:22px 24px 24px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-          <span class="tag tag-fight">DEFLOCK NC</span><span class="dim" style="font-size:12px;">May 21, 2026</span>
-        </div>
-        <h3 style="font-size:19px;font-weight:800;line-height:1.25;margin:0 0 10px;">Dishonesty &amp; lack of transparency from the NC State Highway Patrol office</h3>
-        <p class="muted" style="font-size:14px;line-height:1.6;margin:0;">After Amazon's Super Bowl ad promoting AI cameras to find lost pets, we filed public-records requests with NC agencies — including the NC State Highway Patrol — about their partnerships with surveillance vendors like Flock, Amazon and Ring. The responses revealed troubling gaps in candor about what is collected and shared.</p>
-        <p style="margin:12px 0 0;font-weight:700;font-size:14px;color:var(--orange);">Read the full article →</p>
-      </div>
-    </a>
-
-    <a class="card" href="article-creedmoor.html" style="padding:0;overflow:hidden;display:block;color:var(--ink);">
-      <img src="assets/news/creedmoor.svg" alt="DeFlock NC — Mass surveillance in Creedmoor" loading="lazy" style="width:100%;display:block;border-bottom:1px solid var(--border2);">
-      <div style="padding:22px 24px 24px;">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-          <span class="tag tag-fight">DEFLOCK NC</span><span class="dim" style="font-size:12px;">May 12, 2026</span>
-        </div>
-        <h3 style="font-size:19px;font-weight:800;line-height:1.25;margin:0 0 10px;">Mass surveillance in Creedmoor</h3>
-        <p class="muted" style="font-size:14px;line-height:1.6;margin:0;">Flock cameras installed in the small town of Creedmoor feed a network that shares footage with more than 200 police departments — in and out of state — and federal law enforcement, quietly logging the movements of residents and anyone just passing through.</p>
-        <p style="margin:12px 0 0;font-weight:700;font-size:14px;color:var(--orange);">Read the full article →</p>
-      </div>
-    </a>
-
+<!-- ===== NEWS FEED (newest first) ===== -->
+<section class="wrap section" style="padding-top:36px;">
+  <div class="feed-tools">
+    <div class="feed-filter" role="group" aria-label="Filter stories">
+      <button type="button" class="chip on" data-filter="all">All stories</button>
+      <button type="button" class="chip" data-filter="own">DeFlock NC reporting</button>
+      <button type="button" class="chip" data-filter="press">News coverage</button>
+    </div>
+    <nav class="feed-jump" aria-label="Jump to month">Jump to: <a href="#m-2026-12">Dec 2026</a> <a href="#m-2026-11">Nov 2026</a> <a href="#m-2026-10">Oct 2026</a> <a href="#m-2026-09">Sep 2026</a> <a href="#m-2026-08">Aug 2026</a> <a href="#m-2026-07">Jul 2026</a> <a href="#m-2026-06">Jun 2026</a> <a href="#m-2026-05">May 2026</a> <a href="#m-2026-04">Apr 2026</a> <a href="#m-2025-12">Dec 2025</a></nav>
   </div>
-</section>
-
-<!-- ===== IN THE NEWS ===== -->
-<section style="background:var(--bg2);padding:70px 0;">
-  <div class="wrap">
-    <div class="kicker" style="margin-bottom:10px;">IN THE NEWS</div>
-    <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 8px;">NC coverage we're tracking</h2>
-    <p class="muted" style="margin:0 0 28px;max-width:720px;">Reporting from North Carolina and national outlets on Flock, the SBI highway program, and the towns pushing back. Images identify each source; links go to the original articles.</p>
-
-    <a class="card newsrow" href="https://www.wbtv.com/2026/12/09/cornelius-town-board-approves-30000-contract-flock-license-plate-cameras/" target="_blank" rel="noopener">
+  <div id="feed">
+    <h3 class="month" id="m-2026-12">December 2026</h3>
+    <div class="month-items">
+    <a class="card newsrow" data-kind="press" href="https://www.wbtv.com/2026/12/09/cornelius-town-board-approves-30000-contract-flock-license-plate-cameras/" target="_blank" rel="noopener">
       <img src="assets/news/wbtv-cornelius.svg" alt="WBTV" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Dec 9, 2026 · WBTV</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Cornelius approves $30,000 contract for 10 Flock cameras →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-12-09">Dec 9, 2026</time> · WBTV</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Cornelius approves $30,000 contract for 10 Flock cameras</div>
         <div class="muted" style="font-size:13.5px;">The Lake Norman town voted unanimously for readers at major intersections and town entrances. The 12-month contract doesn't auto-renew — so residents get another shot at it in a year.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WBTV ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.wunc.org/education/2026-12-08/new-unc-system-policy-surveillance-cameras" target="_blank" rel="noopener">
+    <a class="card newsrow" data-kind="press" href="https://www.wunc.org/education/2026-12-08/new-unc-system-policy-surveillance-cameras" target="_blank" rel="noopener">
       <img src="assets/news/wunc-unc-system.svg" alt="WUNC" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Dec 8, 2026 · WUNC</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">New UNC System policy on surveillance cameras only goes so far →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-12-08">Dec 8, 2026</time> · WUNC</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">New UNC System policy on surveillance cameras only goes so far</div>
         <div class="muted" style="font-size:13.5px;">The systemwide rule (effective Dec 1) caps routine retention at 30 days and requires an administrator and audits — but it doesn't cover the many city-run Flock cameras ringing campuses like NC State.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WUNC ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.wwaytv3.com/brunswick-county-commissioners-vote-3-2-to-terminate-flock-camera-contract/" target="_blank" rel="noopener">
+    <a class="card newsrow" data-kind="press" href="https://www.wwaytv3.com/brunswick-county-commissioners-vote-3-2-to-terminate-flock-camera-contract/" target="_blank" rel="noopener">
       <img src="assets/news/wway-brunswick.svg" alt="WWAY" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Dec 7, 2026 · WWAY</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Brunswick County commissioners vote 3–2 to terminate Flock contract →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-12-07">Dec 7, 2026</time> · WWAY</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Brunswick County commissioners vote 3–2 to terminate Flock contract</div>
         <div class="muted" style="font-size:13.5px;">Commissioners ended the Sheriff's ~$25,000-a-year deal for eight plate readers — the latest Cape Fear county to drop Flock after New Hanover. No shut-off date was announced.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WWAY ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.wral.com/news/local/apex-council-review-flock-policies-town-weighs-alpr-future-december-2026/" target="_blank" rel="noopener">
+    <a class="card newsrow" data-kind="press" href="https://www.wral.com/news/local/apex-council-review-flock-policies-town-weighs-alpr-future-december-2026/" target="_blank" rel="noopener">
       <img src="assets/news/wral-apex.svg" alt="WRAL" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Dec 2026 · WRAL</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Apex council to review Flock policies as town weighs its ALPR future →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-12-03">Dec 2026</time> · WRAL</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Apex council to review Flock policies as town weighs its ALPR future</div>
         <div class="muted" style="font-size:13.5px;">With the contract expiring Jan 31, police cut data retention to 7 days and limited sharing to NC and bordering states. A council committee sent the program to the full council for review.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WRAL ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.axios.com/2026/12/02/flock-safety-layoffs" target="_blank" rel="noopener">
+    <a class="card newsrow" data-kind="press" href="https://www.axios.com/2026/12/02/flock-safety-layoffs" target="_blank" rel="noopener">
       <img src="assets/news/flock-layoffs.svg" alt="Axios" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Dec 2, 2026 · Axios</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Flock is laying off 28% of its staff →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-12-02">Dec 2, 2026</time> · Axios</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Flock is laying off 28% of its staff</div>
         <div class="muted" style="font-size:13.5px;">A WARN notice lists 391 positions, two months after an 18% buyout. Flock cited slower growth as cities across the country cancel contracts.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at Axios ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.wbtv.com/2026/11/25/is-charlotte-poised-more-license-plate-readers/" target="_blank" rel="noopener">
+    </div>
+    <h3 class="month" id="m-2026-11">November 2026</h3>
+    <div class="month-items">
+    <a class="card newsrow" data-kind="press" href="https://www.wbtv.com/2026/11/25/is-charlotte-poised-more-license-plate-readers/" target="_blank" rel="noopener">
       <img src="assets/news/wbtv-charlotte.svg" alt="WBTV" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Nov 25, 2026 · WBTV</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Is Charlotte poised for more license plate readers? →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-11-25">Nov 25, 2026</time> · WBTV</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Is Charlotte poised for more license plate readers?</div>
         <div class="muted" style="font-size:13.5px;">The city issued a request for proposals to replace its plate-reader system. Any contract still has to go before City Council — a similar bid was shelved in 2025.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WBTV ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.wect.com/2026/11/12/wect-investigates-why-are-flock-alpr-cameras-still-up-new-hanover-county/" target="_blank" rel="noopener">
+    <a class="card newsrow" data-kind="press" href="https://www.wect.com/2026/11/12/wect-investigates-why-are-flock-alpr-cameras-still-up-new-hanover-county/" target="_blank" rel="noopener">
       <img src="assets/news/wect-newhanover.svg" alt="WECT" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Nov 12, 2026 · WECT</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Why are Flock cameras still up in New Hanover County? →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-11-12">Nov 12, 2026</time> · WECT</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Why are Flock cameras still up in New Hanover County?</div>
         <div class="muted" style="font-size:13.5px;">Two months after commissioners voted 4–0 to end the contract, cameras were still on their poles. Days later, crews were filmed bagging one in Monkey Junction.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WECT ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.wbtv.com/2026/10/20/unc-charlotte-limits-flock-camera-access-after-wbtv-investigation/" target="_blank" rel="noopener">
+    </div>
+    <h3 class="month" id="m-2026-10">October 2026</h3>
+    <div class="month-items">
+    <a class="card newsrow" data-kind="press" href="https://www.wbtv.com/2026/10/20/unc-charlotte-limits-flock-camera-access-after-wbtv-investigation/" target="_blank" rel="noopener">
       <img src="assets/news/wbtv-uncc.svg" alt="WBTV" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Oct 20, 2026 · WBTV</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">UNC Charlotte limits Flock access after 183,000 out-of-state searches →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-10-20">Oct 20, 2026</time> · WBTV</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">UNC Charlotte limits Flock access after 183,000 out-of-state searches</div>
         <div class="muted" style="font-size:13.5px;">Records showed agencies like Houston PD searched the campus network 183,000+ times in three months; UNCC's own police ran 229. The school now limits access to contiguous states.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WBTV ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.wect.com/2026/10/05/wect-investigates-pender-county-town-becomes-1st-north-carolina-ban-license-plate-readers/" target="_blank" rel="noopener">
+    <a class="card newsrow" data-kind="press" href="https://www.wect.com/2026/10/05/wect-investigates-pender-county-town-becomes-1st-north-carolina-ban-license-plate-readers/" target="_blank" rel="noopener">
       <img src="assets/news/atkinson-ban.svg" alt="WECT" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Oct 5, 2026 · WECT</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Pender County town becomes the first in NC to ban license plate readers →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-10-05">Oct 5, 2026</time> · WECT</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Pender County town becomes the first in NC to ban license plate readers</div>
         <div class="muted" style="font-size:13.5px;">Atkinson's Oct 1 ordinance bars ALPR cameras within town limits, citing the Fourth Amendment — a model any NC town can copy.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WECT ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://nccriminallaw.sog.unc.edu/2026/09/14/quick-thoughts-about-flock-cameras-the-fourth-amendment-and-the-courts/" target="_blank" rel="noopener">
+    </div>
+    <h3 class="month" id="m-2026-09">September 2026</h3>
+    <div class="month-items">
+    <a class="card newsrow" data-kind="press" href="https://nccriminallaw.sog.unc.edu/2026/09/14/quick-thoughts-about-flock-cameras-the-fourth-amendment-and-the-courts/" target="_blank" rel="noopener">
       <img src="assets/news/nc-sog.svg" alt="UNC School of Government" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Sep 14, 2026 · UNC School of Government</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Quick thoughts about Flock cameras, the Fourth Amendment, and the courts →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-09-14">Sep 14, 2026</time> · UNC School of Government</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Quick thoughts about Flock cameras, the Fourth Amendment, and the courts</div>
         <div class="muted" style="font-size:13.5px;">An NC legal scholar walks through the mounting challenges — including <em>Schmidt v. City of Norfolk</em>, now set for argument Jan 26, 2027 in the Fourth Circuit that binds North Carolina, and a California judge's order for a hearing on whether Flock's dragnet is a search.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at UNC School of Government ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://deflockilm.org/flock-in-north-carolina/" target="_blank" rel="noopener">
+    <a class="card newsrow" data-kind="press" href="https://deflockilm.org/flock-in-north-carolina/" target="_blank" rel="noopener">
       <img src="assets/news/deflockilm.svg" alt="DeFlock ILM" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Updated Sep 13, 2026 · DeFlock ILM</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Flock cameras in North Carolina: a town-by-town tracker →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-09-13">Updated Sep 13, 2026</time> · DeFlock ILM</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Flock cameras in North Carolina: a town-by-town tracker</div>
         <div class="muted" style="font-size:13.5px;">A running county-by-county count. Through summer 2026 it logged a wave of cancellations — New Hanover, Asheville, Davidson, Dare, Kitty Hawk and Macon — even as the statewide highway program expanded.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at DeFlock ILM ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://carolinapublicpress.org/80427/flock-backlash-growing-in-some-western-nc-communities/" target="_blank" rel="noopener">
+    <a class="card newsrow" data-kind="press" href="https://carolinapublicpress.org/80427/flock-backlash-growing-in-some-western-nc-communities/" target="_blank" rel="noopener">
       <img src="assets/news/carolinapublicpress.svg" alt="Carolina Public Press" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Sep 2026 · Carolina Public Press</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Flock backlash growing in some Western NC communities →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-09-01">Sep 2026</time> · Carolina Public Press</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Flock backlash growing in some Western NC communities</div>
         <div class="muted" style="font-size:13.5px;">Across the mountains, residents and county boards — Macon, Madison, Asheville, Henderson — are questioning, trimming or ending their Flock contracts. About 85% of NC's roughly 2,800 ALPRs are Flock's.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at Carolina Public Press ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.wbtv.com/2026/08/06/mooresville-police-officer-accused-misusing-flock-safety-cameras/" target="_blank" rel="noopener">
+    </div>
+    <h3 class="month" id="m-2026-08">August 2026</h3>
+    <div class="month-items">
+    <a class="card newsrow" data-kind="press" href="https://www.wbtv.com/2026/08/06/mooresville-police-officer-accused-misusing-flock-safety-cameras/" target="_blank" rel="noopener">
       <img src="assets/news/wbtv-mooresville.svg" alt="WBTV" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Aug 6, 2026 · WBTV</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Mooresville police officer accused of misusing Flock cameras →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-08-06">Aug 6, 2026</time> · WBTV</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Mooresville police officer accused of misusing Flock cameras</div>
         <div class="muted" style="font-size:13.5px;">An internal audit found an officer had searched the Flock system 31 times to track her boyfriend's ex-wife. She was fired and charged; the department opened misuse reviews of 10 more employees.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WBTV ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://dailytarheel.com/article/city-ai-highway-surveillance-north-carolina-budget-20260728" target="_blank" rel="noopener">
+    </div>
+    <h3 class="month" id="m-2026-07">July 2026</h3>
+    <div class="month-items">
+    <a class="card newsrow" data-kind="press" href="https://dailytarheel.com/article/city-ai-highway-surveillance-north-carolina-budget-20260728" target="_blank" rel="noopener">
       <img src="assets/news/dailytarheel.svg" alt="The Daily Tar Heel" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Jul 28, 2026 · The Daily Tar Heel</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">NC authorizes AI license plate readers on all state roads and highways →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-07-28">Jul 28, 2026</time> · The Daily Tar Heel</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">NC authorizes AI license plate readers on all state roads and highways</div>
         <div class="muted" style="font-size:13.5px;">A provision tucked into the $34.4B state budget Gov. Stein signed July 7 makes the SBI highway program permanent and opens it to every NC agency — reaching state-owned roads that are ~78% of the state's roadways.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at The Daily Tar Heel ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.404media.co/you-will-not-speak-on-flock-tonight-county-commissioner-refuses-to-let-residents-opposing-flock-speak-at-meeting/" target="_blank" rel="noopener">
+    <a class="card newsrow own" data-kind="own" href="article-granville.html">
+      <img src="assets/news/granville.svg" alt="DeFlock NC — Granville County Sheriff raises concern" loading="lazy">
+      <div class="txt">
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><span class="tag tag-fight" style="margin-right:8px;">DEFLOCK NC</span><time datetime="2026-07-10">Jul 10, 2026</time> · DeFlock NC</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Granville County Sheriff expresses concern over Flock cameras</div>
+        <div class="muted" style="font-size:13.5px;">Faced with a proposal to add 10 Flock cameras across the county, Sheriff Robert Fountain raised concerns and asked that the item be pulled from the agenda for community discussion — a rare public note of caution from a sitting NC sheriff.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read our article →</div>
+      </div>
+    </a>
+    </div>
+    <h3 class="month" id="m-2026-06">June 2026</h3>
+    <div class="month-items">
+    <a class="card newsrow" data-kind="press" href="https://www.404media.co/you-will-not-speak-on-flock-tonight-county-commissioner-refuses-to-let-residents-opposing-flock-speak-at-meeting/" target="_blank" rel="noopener">
       <img src="assets/news/404media.svg" alt="404 Media" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Jun 12, 2026 · 404 Media</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">'You Will Not Speak on Flock Tonight' →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-06-12">Jun 12, 2026</time> · 404 Media</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">'You Will Not Speak on Flock Tonight'</div>
         <div class="muted" style="font-size:13.5px;">A Madison County commissioner blocked dozens of residents from speaking against Flock, forcing the group to pick a single spokesperson.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at 404 Media ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.wral.com/news/nccapitol/north-carolina-highway-license-plate-reader-permanent-june-2026/" target="_blank" rel="noopener">
+    <a class="card newsrow" data-kind="press" href="https://www.wral.com/news/nccapitol/north-carolina-highway-license-plate-reader-permanent-june-2026/" target="_blank" rel="noopener">
       <img src="assets/news/wral-highway.svg" alt="WRAL" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Jun 3, 2026 · WRAL</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">NC moves to lock in the highway license plate reader program permanently →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-06-03">Jun 3, 2026</time> · WRAL</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">NC moves to lock in the highway license plate reader program permanently</div>
         <div class="muted" style="font-size:13.5px;">Lawmakers advance a plan to make the SBI's highway ALPR pilot permanent as its 2026 expiration approaches.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WRAL ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://myfox8.com/news/push-to-increase-number-of-license-plate-readers-in-nc/" target="_blank" rel="noopener">
+    </div>
+    <h3 class="month" id="m-2026-05">May 2026</h3>
+    <div class="month-items">
+    <a class="card newsrow own" data-kind="own" href="article-ncshp.html">
+      <img src="assets/news/ncshp.svg" alt="DeFlock NC — NC State Highway Patrol transparency" loading="lazy">
+      <div class="txt">
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><span class="tag tag-fight" style="margin-right:8px;">DEFLOCK NC</span><time datetime="2026-05-21">May 21, 2026</time> · DeFlock NC</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Dishonesty &amp; lack of transparency from the NC State Highway Patrol office</div>
+        <div class="muted" style="font-size:13.5px;">After Amazon's Super Bowl ad promoting AI cameras to find lost pets, we filed public-records requests with NC agencies — including the NC State Highway Patrol — about their partnerships with surveillance vendors like Flock, Amazon and Ring. The responses revealed troubling gaps in candor about what is collected and shared.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read our article →</div>
+      </div>
+    </a>
+    <a class="card newsrow" data-kind="press" href="https://myfox8.com/news/push-to-increase-number-of-license-plate-readers-in-nc/" target="_blank" rel="noopener">
       <img src="assets/news/fox8.svg" alt="FOX8 WGHP" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">May 20, 2026 · FOX8 WGHP</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Push to increase the number of license plate readers in NC →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-05-20">May 20, 2026</time> · FOX8 WGHP</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Push to increase the number of license plate readers in NC</div>
         <div class="muted" style="font-size:13.5px;">The SBI, partnering with NCDOT, wants readers on every major highway entering and leaving the state — and an extension through 2028.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at FOX8 WGHP ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.wral.com/news/local/pittsboro-terminates-flock-camera-contract-may-2026/" target="_blank" rel="noopener">
+    <a class="card newsrow" data-kind="press" href="https://www.wral.com/news/local/pittsboro-terminates-flock-camera-contract-may-2026/" target="_blank" rel="noopener">
       <img src="assets/news/wral-pittsboro.svg" alt="WRAL" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">May 13, 2026 · WRAL</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Pittsboro leaders vote to terminate Flock camera contract →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-05-13">May 13, 2026</time> · WRAL</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Pittsboro leaders vote to terminate Flock camera contract</div>
         <div class="muted" style="font-size:13.5px;">Pittsboro's board voted to end its Flock Safety contract and have the equipment deactivated and removed by July 1.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at WRAL ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://indyweek.com/news/what-the-flock-an-explainer-on-the-controversial-license-plate-reading-cameras-deployed-across-the-triangle/" target="_blank" rel="noopener">
+    <a class="card newsrow own" data-kind="own" href="article-creedmoor.html">
+      <img src="assets/news/creedmoor.svg" alt="DeFlock NC — Mass surveillance in Creedmoor" loading="lazy">
+      <div class="txt">
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><span class="tag tag-fight" style="margin-right:8px;">DEFLOCK NC</span><time datetime="2026-05-12">May 12, 2026</time> · DeFlock NC</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Mass surveillance in Creedmoor</div>
+        <div class="muted" style="font-size:13.5px;">Flock cameras installed in the small town of Creedmoor feed a network that shares footage with more than 200 police departments — in and out of state — and federal law enforcement, quietly logging the movements of residents and anyone just passing through.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read our article →</div>
+      </div>
+    </a>
+    </div>
+    <h3 class="month" id="m-2026-04">April 2026</h3>
+    <div class="month-items">
+    <a class="card newsrow" data-kind="press" href="https://indyweek.com/news/what-the-flock-an-explainer-on-the-controversial-license-plate-reading-cameras-deployed-across-the-triangle/" target="_blank" rel="noopener">
       <img src="assets/news/indyweek.svg" alt="INDY Week" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Apr 27, 2026 · INDY Week</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">What the Flock?: an explainer on the Triangle's plate-reading cameras →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2026-04-27">Apr 27, 2026</time> · INDY Week</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">What the Flock?: an explainer on the Triangle's plate-reading cameras</div>
         <div class="muted" style="font-size:13.5px;">A deep explainer that follows Apex resident George Hogan's push to stop his town from renewing its Flock contract.</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at INDY Week ↗</div>
       </div>
     </a>
-
-    <a class="card newsrow" href="https://www.hillsboroughnc.gov/Home/Components/News/News/856/14" target="_blank" rel="noopener">
+    </div>
+    <h3 class="month" id="m-2025-12">December 2025</h3>
+    <div class="month-items">
+    <a class="card newsrow" data-kind="press" href="https://www.hillsboroughnc.gov/Home/Components/News/News/856/14" target="_blank" rel="noopener">
       <img src="assets/news/hillsborough.svg" alt="Town of Hillsborough" loading="lazy">
       <div class="txt">
-        <div class="dim" style="font-size:12px;margin-bottom:2px;">Dec 3, 2025 · Town of Hillsborough</div>
-        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Hillsborough cancels contract for license plate reader cameras →</div>
+        <div class="dim" style="font-size:12px;margin-bottom:4px;"><time datetime="2025-12-03">Dec 3, 2025</time> · Town of Hillsborough</div>
+        <div style="font-size:17px;font-weight:800;margin:2px 0 4px;">Hillsborough cancels contract for license plate reader cameras</div>
         <div class="muted" style="font-size:13.5px;">Town leaders terminated the ~$81,500 contract after a closer review found language letting Flock share data with "any government entity or third party."</div>
+        <div style="font-size:13px;font-weight:700;color:var(--orange);margin-top:8px;">Read at Town of Hillsborough ↗</div>
       </div>
     </a>
-
+    </div>
   </div>
+  <p class="dim" style="font-size:12.5px;margin-top:8px;">Newest first. Stories marked <span class="tag tag-fight">DEFLOCK NC</span> are our own reporting; everything else links to the original outlet. Thumbnails are our own illustrations, not the outlets' logos.</p>
 </section>
+<script>
+(function(){var chips=document.querySelectorAll(".feed-filter .chip");chips.forEach(function(c){c.addEventListener("click",function(){var f=c.getAttribute("data-filter");chips.forEach(function(x){x.classList.toggle("on",x===c);});document.querySelectorAll("#feed .newsrow").forEach(function(r){r.style.display=(f==="all"||r.getAttribute("data-kind")===f)?"":"none";});document.querySelectorAll("#feed .month").forEach(function(h){var box=h.nextElementSibling,any=false;box.querySelectorAll(".newsrow").forEach(function(r){if(r.style.display!=="none")any=true;});h.style.display=any?"":"none";});});});})();
+</script>
 
 <!-- ===== TIP CTA ===== -->
 <section class="wrap section" style="text-align:center;max-width:760px;">
@@ -304,10 +324,13 @@
 <footer class="footer wrap">
   <div class="dim">© 2026 DeFlock NC · Contact <a href="mailto:info@deflocknc.org">info@deflocknc.org</a> · Independent &amp; volunteer-run. Not affiliated with Flock Safety, Inc., or DeFlock.org.</div>
   <div class="soc">
-    <a href="contact.html">Contact</a>
-    <a href="https://x.com/DeFlockNC" target="_blank" rel="noopener">X @DeFlockNC</a>
+    <a href="news.html">News</a>
     <a href="near-you.html">Near You</a>
+    <a href="take-action.html">Take Action</a>
+    <a href="contact.html">Contact</a>
+    <a href="search.html">Search</a>
     <a href="https://maps.deflock.org/" target="_blank" rel="noopener">Camera Map</a>
+    <a href="https://x.com/DeFlockNC" target="_blank" rel="noopener">X @DeFlockNC</a>
   </div>
 </footer>
 

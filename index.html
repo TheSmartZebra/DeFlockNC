@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/favicon-64.png">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
@@ -32,13 +32,13 @@
   </a>
   <nav class="navlinks">
     <a href="index.html" class="active">Home</a>
-    <a href="cameras.html">The Cameras</a>
-    <a href="who-runs-nc.html">Who Runs NC</a>
     <a href="news.html">News</a>
+    <a href="near-you.html">Near You</a>
+    <a href="cameras.html">The Cameras</a>
     <a href="faq.html">FAQ</a>
+    <a href="who-runs-nc.html">Who Runs NC</a>
     <a href="take-action.html">Take Action</a>
     <a href="materials.html">Materials</a>
-    <a href="near-you.html">Near You</a>
     <a href="flockwatch.html">FLOCKWATCH</a>
   </nav>
   <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" onclick="var n=this.closest('.nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">
@@ -74,14 +74,67 @@
 <section class="wrap section-tight">
   <div class="card" style="border-color:#FF5A1F55;">
     <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
-      <div class="kicker">LATEST IN NC · DECEMBER 2026</div>
+      <div class="kicker">LATEST NEWS IN NC</div>
       <a href="news.html" style="font-size:13px;font-weight:700;">All news →</a>
     </div>
-    <ul class="clean">
+    <ul class="clean" id="latest-list">
       <li><div><strong>Brunswick County drops Flock.</strong> Commissioners voted 3–2 on Dec 7 to end the Sheriff's contract for 8 plate readers. <a href="https://www.wwaytv3.com/brunswick-county-commissioners-vote-3-2-to-terminate-flock-camera-contract/" target="_blank" rel="noopener">WWAY</a></div></li>
       <li><div><strong>Apex decides by Jan 31.</strong> The town's Flock contract is expiring and the full council is reviewing it. Wake County residents: <a href="take-action.html">make your voice heard</a>.</div></li>
       <li><div><strong>Cornelius goes the other way.</strong> The town approved 10 new Flock cameras on Dec 7. The 12-month deal doesn't auto-renew. <a href="https://www.wbtv.com/2026/12/09/cornelius-town-board-approves-30000-contract-flock-license-plate-cameras/" target="_blank" rel="noopener">WBTV</a></div></li>
       <li><div><strong>First outright ban in NC.</strong> Atkinson, in Pender County, banned plate-reader cameras within town limits in October. <a href="https://www.wect.com/2026/10/05/wect-investigates-pender-county-town-becomes-1st-north-carolina-ban-license-plate-readers/" target="_blank" rel="noopener">WECT</a></div></li>
+    </ul>
+  </div>
+</section>
+
+<script>
+/* Keeps "Latest news" in sync with the newest four stories on news.html. */
+(function(){var ul=document.getElementById("latest-list");if(!ul||!window.DOMParser)return;fetch("news.html").then(function(r){return r.text();}).then(function(h){var d=new DOMParser().parseFromString(h,"text/html");var rows=d.querySelectorAll("#feed .newsrow");if(rows.length<4)return;var out="";for(var i=0;i<4;i++){var a=rows[i],t=a.querySelector("time"),meta=a.querySelector(".dim"),title=a.querySelector(".txt > div:nth-child(2)");var src=meta?meta.textContent.split("·").pop().trim():"";var href=a.getAttribute("href");var ext=a.getAttribute("target")?' target="_blank" rel="noopener"':"";out+='<li><div><span class="dim" style="font-size:12.5px;">'+(t?t.textContent:"")+" · "+src+'</span><br><a href="'+href+'"'+ext+' style="color:var(--ink);font-weight:700;">'+title.innerHTML+'</a></div></li>';}ul.innerHTML=out;}).catch(function(){});})();
+</script>
+
+<!-- ===== NEAR YOU BANNER ===== -->
+<section class="wrap section-tight">
+  <a href="near-you.html" class="card" style="display:flex;gap:22px;align-items:center;flex-wrap:wrap;justify-content:space-between;border-color:var(--orange);background:linear-gradient(100deg,#241a12,#0f1114);color:var(--ink);">
+    <div style="display:flex;gap:18px;align-items:center;flex:1;min-width:280px;">
+      <div class="icon-badge" style="width:52px;height:52px;margin:0;"><svg viewBox="0 0 24 24" style="width:28px;height:28px;"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+      <div>
+        <div class="kicker" style="margin-bottom:6px;">FIND OUT IN 10 SECONDS</div>
+        <div style="font-size:22px;font-weight:900;text-transform:uppercase;line-height:1.1;">Are there Flock cameras where you live?</div>
+        <div class="muted" style="font-size:14.5px;line-height:1.6;margin-top:6px;">Enter your ZIP or share your location to see your county's camera status — active, being decided, or dropped — and your next local meeting.</div>
+      </div>
+    </div>
+    <span class="btn btn-orange btn-lg" style="flex-shrink:0;">Check my area →</span>
+  </a>
+</section>
+
+<!-- ===== PLAIN ENGLISH ===== -->
+<section class="wrap section-tight">
+  <div class="card" style="border-color:#FF5A1F55;">
+    <div class="kicker" style="margin-bottom:16px;">NEW TO THIS? IN PLAIN ENGLISH</div>
+    <div class="grid g3">
+      <div><div style="font-weight:800;font-size:17px;margin-bottom:8px;">What is a Flock camera?</div><p class="muted" style="font-size:14.5px;line-height:1.65;margin:0;">A camera on a pole that automatically photographs <strong>every car</strong> that drives past and reads its license plate &mdash; day and night, whether or not you’ve done anything wrong.</p></div>
+      <div><div style="font-weight:800;font-size:17px;margin-bottom:8px;">Why is that a problem?</div><p class="muted" style="font-size:14.5px;line-height:1.65;margin:0;">It doesn’t just track suspects &mdash; it logs <strong>everyone’s</strong> movements into a searchable database that thousands of agencies (sometimes federal) can search with <strong>no warrant</strong>. Fewer than 1 in 100 scans is ever tied to a crime.</p></div>
+      <div><div style="font-weight:800;font-size:17px;margin-bottom:8px;">Why should I care?</div><p class="muted" style="font-size:14.5px;line-height:1.65;margin:0;">A permanent map of everywhere you drive &mdash; home, work, church, the doctor, a protest &mdash; can be leaked, misused, or turned against you. And <strong>no one voted</strong> to build it.</p></div>
+    </div>
+    <p style="margin:18px 0 0;"><a class="btn btn-ghost" href="faq.html">More plain-English answers &rarr;</a> <a class="btn btn-ghost" href="cameras.html">How the cameras work &rarr;</a></p>
+  </div>
+</section>
+
+<!-- ===== PROBLEM ===== -->
+<section class="wrap section split">
+  <div>
+    <h2 style="font-size:33px;font-weight:900;text-transform:uppercase;margin:0 0 18px;">What Flock actually collects</h2>
+    <p style="font-size:16px;line-height:1.7;color:var(--mut);margin:0 0 16px;">Flock Safety sells pole-mounted cameras to police departments, sheriffs, HOAs and businesses across NC. Every vehicle that passes is photographed and logged — plate, make, model, color, even bumper stickers and roof racks — into a searchable, shareable database.</p>
+    <p style="font-size:16px;line-height:1.7;color:var(--mut);margin:0 0 16px;">No crime has to be suspected. The record is built anyway, kept for up to 90 days under NC law, and can be shared with other agencies — including out-of-state and federal ones.</p>
+    <p style="font-size:16px;line-height:1.7;color:var(--mut);margin:0 0 22px;">And it's no longer just plate readers: Flock now sells always-on <strong>microphones</strong>, AI <strong>PTZ cameras that follow people</strong>, and <strong>drones</strong> that read plates from the air — all feeding the same database.</p>
+    <a class="btn btn-ghost" href="cameras.html">See Flock's full surveillance stack →</a>
+  </div>
+  <div class="card">
+    <div class="kicker" style="margin-bottom:18px;">WHY IT MATTERS IN NC</div>
+    <ul class="clean">
+      <li><div>Your daily movements — home, work, church, clinic — become a permanent, searchable log.</div></li>
+      <li><div>NC's State Bureau of Investigation highway pilot has grown to roughly <strong>140 cameras across 32 agencies</strong> and logged <strong>150+ million plate scans</strong>.</div></li>
+      <li><div>The SBI's highway plate-reader pilot was set to expire in July 2026 — but lawmakers <strong>locked ALPRs onto NC highways for good</strong>, folding the authority into the 2026 state budget after a standalone bill (HB 206) stalled.</div></li>
+      <li><div>Wrongful stops have already happened — Fayetteville paid a <strong>$60,000 settlement</strong> after Jacqueline McNeill was handcuffed over a plate misread, and Jasmine Horne was wrongfully arrested the same way. <a href="cameras.html">Read the cases →</a></div></li>
     </ul>
   </div>
 </section>
@@ -145,77 +198,21 @@
 (function(){var g=document.getElementById("ow-grid");if(!g)return;var TOTAL=1000,HITS=8,hit={},k=0;while(k<HITS){var r=Math.floor(Math.random()*TOTAL);if(!hit[r]){hit[r]=1;k++;}}var f=document.createDocumentFragment();for(var i=0;i<TOTAL;i++){var d=document.createElement("span");d.className=hit[i]?"ow-dot ow-hit":"ow-dot";f.appendChild(d);}g.appendChild(f);})();
 </script>
 
-<!-- ===== PLAIN ENGLISH ===== -->
-<section class="wrap section-tight">
-  <div class="card" style="border-color:#FF5A1F55;">
-    <div class="kicker" style="margin-bottom:16px;">NEW TO THIS? IN PLAIN ENGLISH</div>
-    <div class="grid g3">
-      <div><div style="font-weight:800;font-size:17px;margin-bottom:8px;">What is a Flock camera?</div><p class="muted" style="font-size:14.5px;line-height:1.65;margin:0;">A camera on a pole that automatically photographs <strong>every car</strong> that drives past and reads its license plate &mdash; day and night, whether or not you’ve done anything wrong.</p></div>
-      <div><div style="font-weight:800;font-size:17px;margin-bottom:8px;">Why is that a problem?</div><p class="muted" style="font-size:14.5px;line-height:1.65;margin:0;">It doesn’t just track suspects &mdash; it logs <strong>everyone’s</strong> movements into a searchable database that thousands of agencies (sometimes federal) can search with <strong>no warrant</strong>. Fewer than 1 in 100 scans is ever tied to a crime.</p></div>
-      <div><div style="font-weight:800;font-size:17px;margin-bottom:8px;">Why should I care?</div><p class="muted" style="font-size:14.5px;line-height:1.65;margin:0;">A permanent map of everywhere you drive &mdash; home, work, church, the doctor, a protest &mdash; can be leaked, misused, or turned against you. And <strong>no one voted</strong> to build it.</p></div>
-    </div>
-    <p style="margin:18px 0 0;"><a class="btn btn-ghost" href="faq.html">More plain-English answers &rarr;</a> <a class="btn btn-ghost" href="cameras.html">How the cameras work &rarr;</a></p>
+<!-- ===== NC METRICS DASHBOARD ===== -->
+<section class="wrap section">
+  <div class="kicker" style="text-align:center;display:block;margin-bottom:10px;">NC BY THE NUMBERS</div>
+  <h2 style="font-size:30px;font-weight:900;text-transform:uppercase;text-align:center;margin:0 0 38px;">The scale of it in North Carolina</h2>
+  <div class="grid g4">
+    <div class="card" style="text-align:center;"><div style="font-size:40px;font-weight:900;color:var(--orange);line-height:1;">150M+</div><div class="muted" style="font-size:13.5px;margin-top:10px;">plate scans logged by NC's SBI highway pilot (32 agencies) so far</div></div>
+    <div class="card" style="text-align:center;"><div style="font-size:40px;font-weight:900;color:var(--orange);line-height:1;">~1,000</div><div class="muted" style="font-size:13.5px;margin-top:10px;">agencies that can search one NC town's plate data (Apex records)</div></div>
+    <div class="card" style="text-align:center;"><div data-count="total" style="font-size:40px;font-weight:900;color:var(--orange);line-height:1;">37</div><div class="muted" style="font-size:13.5px;margin-top:10px;">NC communities we track — active, being decided, or dropped</div></div>
+    <div class="card" style="text-align:center;"><div data-count="dropped" style="font-size:40px;font-weight:900;color:var(--orange);line-height:1;">11</div><div class="muted" style="font-size:13.5px;margin-top:10px;">NC communities that have cancelled, dropped or banned Flock — most in 2026</div></div>
   </div>
+  <p class="dim" style="text-align:center;font-size:12px;margin-top:18px;">Sources: <a href="https://www.wral.com/news/nccapitol/surveillance-drivers-camera-alpr-license-plate-reader-nc-budget-public-safety-privacy-july-2026/" target="_blank" rel="noopener">WRAL</a> / <a href="https://www.govtech.com/public-safety/report-calls-for-more-license-plate-scanners-in-north-carolina" target="_blank" rel="noopener">GovTech</a> (SBI pilot) · <a href="https://www.cbs17.com/news/local-news/wake-county-news/some-apex-homeowners-pushing-back-against-license-plate-reader-technology/" target="_blank" rel="noopener">CBS17</a> (Apex data-sharing) · our <a href="cameras.html#deployments">deployment tracker</a>.</p>
 </section>
-
-<!-- ===== PROBLEM ===== -->
-<section class="wrap section split">
-  <div>
-    <h2 style="font-size:33px;font-weight:900;text-transform:uppercase;margin:0 0 18px;">What is a Flock camera, actually?</h2>
-    <p style="font-size:16px;line-height:1.7;color:var(--mut);margin:0 0 16px;">Flock Safety sells pole-mounted cameras to police departments, sheriffs, HOAs and businesses across NC. Every vehicle that passes is photographed and logged — plate, make, model, color, even bumper stickers and roof racks — into a searchable, shareable database.</p>
-    <p style="font-size:16px;line-height:1.7;color:var(--mut);margin:0 0 16px;">No crime has to be suspected. The record is built anyway, kept for up to 90 days under NC law, and can be shared with other agencies — including out-of-state and federal ones.</p>
-    <p style="font-size:16px;line-height:1.7;color:var(--mut);margin:0 0 22px;">And it's no longer just plate readers: Flock now sells always-on <strong>microphones</strong>, AI <strong>PTZ cameras that follow people</strong>, and <strong>drones</strong> that read plates from the air — all feeding the same database.</p>
-    <a class="btn btn-ghost" href="cameras.html">See Flock's full surveillance stack →</a>
-  </div>
-  <div class="card">
-    <div class="kicker" style="margin-bottom:18px;">WHY IT MATTERS IN NC</div>
-    <ul class="clean">
-      <li><div>Your daily movements — home, work, church, clinic — become a permanent, searchable log.</div></li>
-      <li><div>NC's State Bureau of Investigation highway pilot has grown to roughly <strong>140 cameras across 32 agencies</strong> and logged <strong>150+ million plate scans</strong>.</div></li>
-      <li><div>The SBI's highway plate-reader pilot was set to expire in July 2026 — but lawmakers <strong>locked ALPRs onto NC highways for good</strong>, folding the authority into the 2026 state budget after a standalone bill (HB 206) stalled.</div></li>
-      <li><div>Wrongful stops have already happened — Fayetteville paid a <strong>$60,000 settlement</strong> after Jacqueline McNeill was handcuffed over a plate misread, and Jasmine Horne was wrongfully arrested the same way. <a href="cameras.html">Read the cases →</a></div></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ===== NEAR YOU BANNER ===== -->
-<section class="wrap section-tight">
-  <a href="near-you.html" class="card" style="display:flex;gap:22px;align-items:center;flex-wrap:wrap;justify-content:space-between;border-color:var(--orange);background:linear-gradient(100deg,#241a12,#0f1114);color:var(--ink);">
-    <div style="display:flex;gap:18px;align-items:center;flex:1;min-width:280px;">
-      <div class="icon-badge" style="width:52px;height:52px;margin:0;"><svg viewBox="0 0 24 24" style="width:28px;height:28px;"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-      <div>
-        <div class="kicker" style="margin-bottom:6px;">FIND OUT IN 10 SECONDS</div>
-        <div style="font-size:22px;font-weight:900;text-transform:uppercase;line-height:1.1;">Are there Flock cameras where you live?</div>
-        <div class="muted" style="font-size:14.5px;line-height:1.6;margin-top:6px;">Enter your ZIP or share your location to see your county's camera status — active, being decided, or dropped — and your next local meeting.</div>
-      </div>
-    </div>
-    <span class="btn btn-orange btn-lg" style="flex-shrink:0;">Check my area →</span>
-  </a>
-</section>
-
-<!-- ===== HOW TO HELP ===== -->
-<section style="background:var(--bg2);padding:78px 0;">
-  <div class="wrap">
-    <h2 style="font-size:33px;font-weight:900;text-transform:uppercase;text-align:center;margin:0 0 44px;">Three ways to help rein in Flock in NC</h2>
-    <div class="grid g3">
-      <div class="card">
-        <div style="font-size:34px;font-weight:900;color:var(--orange);margin-bottom:12px;">01</div>
-        <div style="font-size:19px;font-weight:800;margin-bottom:10px;">Learn what's near you</div>
-        <div class="muted" style="font-size:14px;line-height:1.6;">Check the crowdsourced <a href="https://maps.deflock.org/" target="_blank" rel="noopener">DeFlock camera map</a> to see if ALPRs are already watching your street — or <a href="near-you.html">enter your ZIP</a> to see your county's status and next meeting.</div>
-      </div>
-      <div class="card">
-        <div style="font-size:34px;font-weight:900;color:var(--orange);margin-bottom:12px;">02</div>
-        <div style="font-size:19px;font-weight:800;margin-bottom:10px;">Contact the people in charge</div>
-        <div class="muted" style="font-size:14px;line-height:1.6;">Message your <a href="who-runs-nc.html">NC legislators and local officials</a> and ask them to cancel ALPR contracts and take the cameras down.</div>
-      </div>
-      <div class="card">
-        <div style="font-size:34px;font-weight:900;color:var(--orange);margin-bottom:12px;">03</div>
-        <div style="font-size:19px;font-weight:800;margin-bottom:10px;">Show up & speak out</div>
-        <div class="muted" style="font-size:14px;line-height:1.6;">Use the <a href="take-action.html">toolbox</a> — records-request templates, talking points, and printable <a href="materials.html">flyers &amp; stickers</a>.</div>
-      </div>
-    </div>
-  </div>
-</section>
+<script>
+(function(){var els=document.querySelectorAll("[data-count]");if(!els.length)return;fetch("deployments.json?t="+Math.floor(Date.now()/300000)).then(function(r){return r.json();}).then(function(d){var c=d.communities||[];els.forEach(function(el){var k=el.getAttribute("data-count");el.textContent=k==="total"?c.length:c.filter(function(x){return x.status===k;}).length;});}).catch(function(){});})();
+</script>
 
 <!-- ===== DOES IT WORK ===== -->
 <section class="wrap section">
@@ -252,21 +249,29 @@
   </div>
 </section>
 
-<!-- ===== NC METRICS DASHBOARD ===== -->
-<section class="wrap section">
-  <div class="kicker" style="text-align:center;display:block;margin-bottom:10px;">NC BY THE NUMBERS</div>
-  <h2 style="font-size:30px;font-weight:900;text-transform:uppercase;text-align:center;margin:0 0 38px;">The scale of it in North Carolina</h2>
-  <div class="grid g4">
-    <div class="card" style="text-align:center;"><div style="font-size:40px;font-weight:900;color:var(--orange);line-height:1;">150M+</div><div class="muted" style="font-size:13.5px;margin-top:10px;">plate scans logged by NC's SBI highway pilot (32 agencies) so far</div></div>
-    <div class="card" style="text-align:center;"><div style="font-size:40px;font-weight:900;color:var(--orange);line-height:1;">~1,000</div><div class="muted" style="font-size:13.5px;margin-top:10px;">agencies that can search one NC town's plate data (Apex records)</div></div>
-    <div class="card" style="text-align:center;"><div data-count="total" style="font-size:40px;font-weight:900;color:var(--orange);line-height:1;">37</div><div class="muted" style="font-size:13.5px;margin-top:10px;">NC communities we track — active, being decided, or dropped</div></div>
-    <div class="card" style="text-align:center;"><div data-count="dropped" style="font-size:40px;font-weight:900;color:var(--orange);line-height:1;">11</div><div class="muted" style="font-size:13.5px;margin-top:10px;">NC communities that have cancelled, dropped or banned Flock — most in 2026</div></div>
+<!-- ===== HOW TO HELP ===== -->
+<section style="background:var(--bg2);padding:78px 0;">
+  <div class="wrap">
+    <h2 style="font-size:33px;font-weight:900;text-transform:uppercase;text-align:center;margin:0 0 44px;">Three ways to help rein in Flock in NC</h2>
+    <div class="grid g3">
+      <div class="card">
+        <div style="font-size:34px;font-weight:900;color:var(--orange);margin-bottom:12px;">01</div>
+        <div style="font-size:19px;font-weight:800;margin-bottom:10px;">Learn what's near you</div>
+        <div class="muted" style="font-size:14px;line-height:1.6;">Check the crowdsourced <a href="https://maps.deflock.org/" target="_blank" rel="noopener">DeFlock camera map</a> to see if ALPRs are already watching your street — or <a href="near-you.html">enter your ZIP</a> to see your county's status and next meeting.</div>
+      </div>
+      <div class="card">
+        <div style="font-size:34px;font-weight:900;color:var(--orange);margin-bottom:12px;">02</div>
+        <div style="font-size:19px;font-weight:800;margin-bottom:10px;">Contact the people in charge</div>
+        <div class="muted" style="font-size:14px;line-height:1.6;">Message your <a href="who-runs-nc.html">NC legislators and local officials</a> and ask them to cancel ALPR contracts and take the cameras down.</div>
+      </div>
+      <div class="card">
+        <div style="font-size:34px;font-weight:900;color:var(--orange);margin-bottom:12px;">03</div>
+        <div style="font-size:19px;font-weight:800;margin-bottom:10px;">Show up & speak out</div>
+        <div class="muted" style="font-size:14px;line-height:1.6;">Use the <a href="take-action.html">toolbox</a> — records-request templates, talking points, and printable <a href="materials.html">flyers &amp; stickers</a>.</div>
+      </div>
+    </div>
   </div>
-  <p class="dim" style="text-align:center;font-size:12px;margin-top:18px;">Sources: <a href="https://www.wral.com/news/nccapitol/surveillance-drivers-camera-alpr-license-plate-reader-nc-budget-public-safety-privacy-july-2026/" target="_blank" rel="noopener">WRAL</a> / <a href="https://www.govtech.com/public-safety/report-calls-for-more-license-plate-scanners-in-north-carolina" target="_blank" rel="noopener">GovTech</a> (SBI pilot) · <a href="https://www.cbs17.com/news/local-news/wake-county-news/some-apex-homeowners-pushing-back-against-license-plate-reader-technology/" target="_blank" rel="noopener">CBS17</a> (Apex data-sharing) · our <a href="cameras.html#deployments">deployment tracker</a>.</p>
 </section>
-<script>
-(function(){var els=document.querySelectorAll("[data-count]");if(!els.length)return;fetch("deployments.json?t="+Math.floor(Date.now()/300000)).then(function(r){return r.json();}).then(function(d){var c=d.communities||[];els.forEach(function(el){var k=el.getAttribute("data-count");el.textContent=k==="total"?c.length:c.filter(function(x){return x.status===k;}).length;});}).catch(function(){});})();
-</script>
 
 <!-- ===== CTA ===== -->
 <section style="background:var(--orange);padding:60px 0;">
@@ -318,11 +323,13 @@
 <footer class="footer wrap">
   <div class="dim">© 2026 DeFlock NC · Contact <a href="mailto:info@deflocknc.org">info@deflocknc.org</a> · Independent &amp; volunteer-run. Not affiliated with Flock Safety, Inc., or DeFlock.org.</div>
   <div class="soc">
-    <a href="https://x.com/DeFlockNC" target="_blank" rel="noopener">X @DeFlockNC</a>
-    <a href="contact.html">Contact</a>
+    <a href="news.html">News</a>
     <a href="near-you.html">Near You</a>
-    <a href="flockwatch.html">FLOCKWATCH</a>
+    <a href="take-action.html">Take Action</a>
+    <a href="contact.html">Contact</a>
+    <a href="search.html">Search</a>
     <a href="https://maps.deflock.org/" target="_blank" rel="noopener">Camera Map</a>
+    <a href="https://x.com/DeFlockNC" target="_blank" rel="noopener">X @DeFlockNC</a>
   </div>
 </footer>
 

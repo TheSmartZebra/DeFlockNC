@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/favicon-64.png">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
@@ -32,13 +32,13 @@
   </a>
   <nav class="navlinks">
     <a href="index.html">Home</a>
-    <a href="cameras.html" class="active">The Cameras</a>
-    <a href="who-runs-nc.html">Who Runs NC</a>
     <a href="news.html">News</a>
+    <a href="near-you.html">Near You</a>
+    <a href="cameras.html" class="active">The Cameras</a>
     <a href="faq.html">FAQ</a>
+    <a href="who-runs-nc.html">Who Runs NC</a>
     <a href="take-action.html">Take Action</a>
     <a href="materials.html">Materials</a>
-    <a href="near-you.html">Near You</a>
     <a href="flockwatch.html">FLOCKWATCH</a>
   </nav>
   <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" onclick="var n=this.closest('.nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">
@@ -55,6 +55,7 @@
     <div class="eyebrow" style="margin-bottom:20px;">THE TECHNOLOGY</div>
     <h1 style="font-size:46px;font-weight:900;text-transform:uppercase;margin:0 0 18px;line-height:1.05;">How Flock cameras work — and where they are in NC</h1>
     <p class="lead">Automated license plate readers (ALPRs) are not "just traffic cameras." They are a networked, searchable, always-on record of who drives where — and plate readers are only the start of Flock's fast-growing surveillance suite. Here's what it all captures, what NC law allows, and where it's already been installed.</p>
+    <nav class="toc" aria-label="On this page"><span>On this page:</span><a href="#how-it-works">How it works</a><a href="#stack">Beyond plate readers</a><a href="#nc-law">NC law</a><a href="#harms">Harms &amp; courts</a><a href="#highways">Highways</a><a href="#deployments">Where they are</a><a href="#money">The money</a></nav>
   </div>
   <figure style="margin:0;justify-self:center;text-align:center;">
     <img src="assets/flock-camera.png" alt="A Flock Safety ALPR camera mounted on a pole" style="width:100%;max-width:340px;border-radius:12px;border:1px solid var(--border2);display:block;margin:0 auto;">
@@ -65,7 +66,7 @@
 <div class="hairline"></div>
 
 <!-- ===== HOW IT WORKS ===== -->
-<section class="wrap section">
+<section id="how-it-works" class="wrap section">
   <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 28px;">What a single camera captures</h2>
   <div class="grid g4">
     <div class="card"><div class="icon-badge"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><div class="kicker">01 · CAPTURE</div><p class="muted" style="font-size:14px;line-height:1.6;margin:12px 0 0;">A photo of every passing vehicle — day or night — regardless of whether any crime is suspected.</p></div>
@@ -89,7 +90,7 @@
 </section>
 
 <!-- ===== SURVEILLANCE STACK ===== -->
-<section class="wrap section">
+<section id="stack" class="wrap section">
   <div class="kicker" style="margin-bottom:10px;">IT'S NOT JUST PLATE READERS</div>
   <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 10px;">Flock is building a full surveillance stack</h2>
   <p class="muted" style="margin:0 0 30px;max-width:760px;">License plate readers were just the beginning. Flock Safety now sells a connected suite that can <strong>see, hear, and follow</strong> — much of it solar-powered and installable without wiring or permits, and all of it feeding the same searchable cloud.</p>
@@ -120,7 +121,7 @@
 </section>
 
 <!-- ===== NC LAW ===== -->
-<section style="background:var(--bg2);padding:70px 0;">
+<section id="nc-law" style="background:var(--bg2);padding:70px 0;">
   <div class="wrap">
     <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 8px;">What North Carolina law actually says</h2>
     <p class="muted" style="margin:0 0 30px;max-width:760px;">NC has some guardrails — and some serious gaps. Key provisions from Article 3D of Chapter 20 and Session Law 2023-151:</p>
@@ -151,7 +152,7 @@
 </section>
 
 <!-- ===== REAL HARMS & COURTS ===== -->
-<section class="wrap section">
+<section id="harms" class="wrap section">
   <div class="kicker" style="margin-bottom:10px;">THIS ISN'T HYPOTHETICAL</div>
   <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 10px;">Misreads have already hurt North Carolinians</h2>
   <p class="muted" style="margin:0 0 28px;max-width:760px;">A plate camera only has to be wrong once. When a "hit" is wrong, officers act on it — and innocent drivers end up in handcuffs.</p>
@@ -196,7 +197,7 @@
       <p class="muted" style="font-size:14px;line-height:1.6;margin:0;">Held 6–3: pulling a person's location-history data from Google is a Fourth Amendment <strong>search</strong> — you keep a reasonable expectation of privacy in your movements <strong>even when a private company holds the data</strong>. The same logic ALPR networks depend on.</p>
     </div>
     <div class="card">
-      <div class="kicker">4TH CIRCUIT · ARGUED DEC 2026 — COVERS NC</div>
+      <div class="kicker">4TH CIRCUIT · ARGUMENT JAN 26, 2027 · COVERS NC</div>
       <div style="font-size:17px;font-weight:800;margin:8px 0 6px;">Schmidt v. City of Norfolk</div>
       <p class="muted" style="font-size:14px;line-height:1.6;margin:0;">A direct Fourth Amendment challenge to a city-wide Flock ALPR network, <strong>now set for oral argument Jan 26, 2027</strong> (moved from a tentative December 2026 date) before the federal appeals court whose rulings <strong>bind North Carolina</strong> — with possible Supreme Court review to follow. In a separate case, a federal judge in California (<em>U.S. v. Thomas</em>, Sept 2026) ordered a hearing on whether Flock's dragnet is itself a search.</p>
     </div>
@@ -205,7 +206,7 @@
 </section>
 
 <!-- ===== HIGHWAY FIGHT ===== -->
-<section class="wrap section">
+<section id="highways" class="wrap section">
   <div class="eyebrow" style="margin-bottom:16px;">HAPPENING NOW · STATEWIDE</div>
   <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 10px;">How NC locked ALPRs onto its highways</h2>
   <p class="muted" style="margin:0 0 28px;max-width:780px;">The most consequential surveillance decision in North Carolina didn't happen at a town council — it happened in Raleigh, and it nearly slipped by unnoticed. Here's the timeline.</p>
@@ -224,7 +225,7 @@
 <!-- ===== NC DEPLOYMENT TABLE ===== -->
 <section class="wrap section" id="deployments">
   <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 8px;">Flock &amp; ALPR deployments across NC</h2>
-  <p class="muted" style="margin:0 0 8px;max-width:760px;">North Carolina has one of the densest Flock footprints in the country (alongside GA, TX, FL and CA): more than <strong>3,000 ALPR cameras</strong> have been documented statewide on the crowdsourced <a href="https://maps.deflock.org/" target="_blank" rel="noopener">DeFlock map</a>, including <strong>700+ verified Flock cameras</strong> run by at least <strong>80 law-enforcement agencies</strong>. Counts below change often, and crowdsourced totals are almost always an undercount.</p>
+  <p class="muted" style="margin:0 0 8px;max-width:760px;">North Carolina has one of the densest Flock footprints in the country (alongside GA, TX, FL and CA): more than <strong>3,000 ALPR cameras</strong> have been documented statewide on the crowdsourced <a href="https://maps.deflock.org/" target="_blank" rel="noopener">DeFlock map</a>, including <strong>700+ verified Flock cameras</strong> run by at least <strong>80 law-enforcement agencies</strong>. Counts below change often, and crowdsourced totals are almost always an undercount. <span class="dim" data-tracker-updated>Tracker last updated December 13, 2026.</span></p>
   <p style="margin:0 0 24px;"><a class="btn btn-ghost" href="https://maps.deflock.org/" target="_blank" rel="noopener">Open the live NC camera map →</a></p>
 
   <div style="overflow-x:auto;">
@@ -275,7 +276,7 @@
 </section>
 
 <!-- ===== THE MONEY ===== -->
-<section class="wrap section">
+<section id="money" class="wrap section">
   <div class="kicker" style="margin-bottom:10px;">FOLLOW THE MONEY</div>
   <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 10px;">What all of this costs you</h2>
   <p class="muted" style="margin:0 0 26px;max-width:760px;">Flock leases its cameras at roughly <strong>$3,000 per camera per year</strong>, plus installation fees. Multiply that across the <strong>700+ verified Flock cameras</strong> in North Carolina and taxpayers are sending millions of public dollars a year to a private surveillance vendor — often without a single line-item budget vote.</p>
@@ -299,7 +300,7 @@
 </section>
 
 <!-- ===== CHECK YOUR AREA ===== -->
-<section style="background:var(--bg2);padding:60px 0;">
+<section id="check" style="background:var(--bg2);padding:60px 0;">
   <div class="wrap">
     <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 20px;">Check your own area</h2>
     <a href="near-you.html" class="card" style="display:flex;gap:22px;align-items:center;flex-wrap:wrap;justify-content:space-between;border-color:var(--orange);color:var(--ink);margin-bottom:24px;">
@@ -331,14 +332,17 @@
 <footer class="footer wrap">
   <div class="dim">© 2026 DeFlock NC · Contact <a href="mailto:info@deflocknc.org">info@deflocknc.org</a> · Independent &amp; volunteer-run. Not affiliated with Flock Safety, Inc., or DeFlock.org.</div>
   <div class="soc">
-    <a href="https://x.com/DeFlockNC" target="_blank" rel="noopener">X @DeFlockNC</a>
-    <a href="contact.html">Contact</a>
+    <a href="news.html">News</a>
     <a href="near-you.html">Near You</a>
+    <a href="take-action.html">Take Action</a>
+    <a href="contact.html">Contact</a>
+    <a href="search.html">Search</a>
     <a href="https://maps.deflock.org/" target="_blank" rel="noopener">Camera Map</a>
+    <a href="https://x.com/DeFlockNC" target="_blank" rel="noopener">X @DeFlockNC</a>
   </div>
 </footer>
 
-<script src="deployments.js"></script>
+<script src="deployments.js?v=2"></script>
 <script src="scan-counter.js"></script>
 </body>
 </html>
