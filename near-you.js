@@ -18,6 +18,7 @@
   var input = document.getElementById('loc');
 
   var COMMUNITIES = [];
+  function showUpdated(d){var el=document.querySelectorAll('[data-tracker-updated]');if(!d||!el.length)return;var p=String(d).split('-');var t=new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});el.forEach(function(e){e.textContent='Tracker last updated '+t+'.';});}
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -149,7 +150,7 @@
   // Load the shared dataset, then render the full statewide list.
   fetch('deployments.json?t=' + Math.floor(Date.now() / 300000))
     .then(function (r) { return r.json(); })
-    .then(function (data) { COMMUNITIES = data.communities || []; renderFullList(); })
+    .then(function (data) { COMMUNITIES = data.communities || []; renderFullList(); showUpdated(data.updated); })
     .catch(function () {
       if (listEl) listEl.innerHTML = '<p class="dim">Could not load the deployment list — see the <a href="cameras.html#deployments">full table on the Cameras page</a>.</p>';
     });

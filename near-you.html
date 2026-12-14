@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/favicon-64.png">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 <style>
   .loc-box{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 10px;}
   .loc-box input{flex:1;min-width:220px;background:var(--panel);border:1.5px solid var(--border2);border-radius:8px;
@@ -41,13 +41,13 @@
   </a>
   <nav class="navlinks">
     <a href="index.html">Home</a>
-    <a href="cameras.html">The Cameras</a>
-    <a href="who-runs-nc.html">Who Runs NC</a>
     <a href="news.html">News</a>
+    <a href="near-you.html" class="active">Near You</a>
+    <a href="cameras.html">The Cameras</a>
     <a href="faq.html">FAQ</a>
+    <a href="who-runs-nc.html">Who Runs NC</a>
     <a href="take-action.html">Take Action</a>
     <a href="materials.html">Materials</a>
-    <a href="near-you.html" class="active">Near You</a>
     <a href="flockwatch.html">FLOCKWATCH</a>
   </nav>
   <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" onclick="var n=this.closest('.nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">
@@ -82,7 +82,7 @@
 <!-- ===== FULL STATEWIDE LIST ===== -->
 <section class="wrap section" style="max-width:960px;">
   <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 8px;">Every tracked community in NC</h2>
-  <p class="muted" style="margin:0 0 24px;max-width:760px;">The full statewide picture — the same tracker that powers the <a href="cameras.html#deployments">deployment table</a>. Sorted by urgency: contracts being decided right now, then active networks, then communities that have dropped Flock.</p>
+  <p class="muted" style="margin:0 0 24px;max-width:760px;">The full statewide picture — the same tracker that powers the <a href="cameras.html#deployments">deployment table</a>. Sorted by urgency: contracts being decided right now, then active networks, then communities that have dropped Flock. <span class="dim" data-tracker-updated></span></p>
   <div id="nearyou-list"><p class="dim">Loading the statewide list…</p></div>
   <p style="margin-top:26px;"><a class="btn btn-ghost" href="cameras.html#deployments">See camera counts &amp; the full table →</a></p>
 </section>
@@ -91,14 +91,17 @@
 <footer class="footer wrap">
   <div class="dim">© 2026 DeFlock NC · Contact <a href="mailto:info@deflocknc.org">info@deflocknc.org</a> · Independent &amp; volunteer-run. Not affiliated with Flock Safety, Inc., or DeFlock.org.</div>
   <div class="soc">
-    <a href="contact.html">Contact</a>
-    <a href="https://x.com/DeFlockNC" target="_blank" rel="noopener">X @DeFlockNC</a>
+    <a href="news.html">News</a>
     <a href="near-you.html">Near You</a>
+    <a href="take-action.html">Take Action</a>
+    <a href="contact.html">Contact</a>
+    <a href="search.html">Search</a>
     <a href="https://maps.deflock.org/" target="_blank" rel="noopener">Camera Map</a>
+    <a href="https://x.com/DeFlockNC" target="_blank" rel="noopener">X @DeFlockNC</a>
   </div>
 </footer>
 
-<script src="near-you.js?v=2"></script>
+<script src="near-you.js?v=3"></script>
 <script src="scan-counter.js"></script>
 </body>
 </html>

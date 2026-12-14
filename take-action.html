@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/favicon-64.png">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
@@ -32,13 +32,13 @@
   </a>
   <nav class="navlinks">
     <a href="index.html">Home</a>
-    <a href="cameras.html">The Cameras</a>
-    <a href="who-runs-nc.html">Who Runs NC</a>
     <a href="news.html">News</a>
+    <a href="near-you.html">Near You</a>
+    <a href="cameras.html">The Cameras</a>
     <a href="faq.html">FAQ</a>
+    <a href="who-runs-nc.html">Who Runs NC</a>
     <a href="take-action.html" class="active">Take Action</a>
     <a href="materials.html">Materials</a>
-    <a href="near-you.html">Near You</a>
     <a href="flockwatch.html">FLOCKWATCH</a>
   </nav>
   <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" onclick="var n=this.closest('.nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">
@@ -54,12 +54,13 @@
   <div class="eyebrow" style="margin-bottom:20px;">THE TOOLBOX</div>
   <h1 style="font-size:46px;font-weight:900;text-transform:uppercase;margin:0 0 18px;line-height:1.05;">Advocate for yourself — here's how</h1>
   <p class="lead">You don't need permission or an organization to make a difference. These are the same tools NC residents used to get Flock cancelled in New Hanover, Brunswick, Davidson, Dare and Macon counties, Asheville, Hillsborough, Pittsboro and Chatham, and to win NC's first outright ban in Atkinson. Most of those wins came in 2026. Pick one and start today.</p>
+    <nav class="toc" aria-label="On this page"><span>On this page:</span><a href="#petition">Petition</a><a href="#whats-next">Coming up</a><a href="#toolbox">5 steps</a><a href="#talking">Talking points</a><a href="#email-templates">Email templates</a><a href="#records-guide">Records requests</a><a href="#public-comment">Public comment</a><a href="#rebuttals">Rebuttals</a><a href="#resources">Groups &amp; resources</a></nav>
 </section>
 
 <div class="hairline"></div>
 
 <!-- ===== PETITION ===== -->
-<section class="wrap section-tight" style="padding-bottom:0;">
+<section id="petition" class="wrap section-tight" style="padding-bottom:0;">
   <div class="card" style="border-color:var(--orange);display:flex;gap:20px;align-items:center;flex-wrap:wrap;justify-content:space-between;">
     <div style="flex:1;min-width:260px;">
       <div class="kicker" style="margin-bottom:8px;">FASTEST THING YOU CAN DO · 60 SECONDS</div>
@@ -71,7 +72,7 @@
 </section>
 
 <!-- ===== WHAT'S NEXT ===== -->
-<section class="wrap section-tight">
+<section id="whats-next" class="wrap section-tight">
   <div class="grid g2">
     <div class="card" style="border-color:var(--orange);background:linear-gradient(100deg,#241a12,#0f1114);">
       <div class="kicker" style="margin-bottom:8px;">DECISION COMING · CONTRACT ENDS JAN 31, 2027</div>
@@ -251,7 +252,7 @@ Thank you,
 </section>
 
 <!-- ===== CONVERSATION STARTERS ===== -->
-<section style="background:var(--bg2);padding:70px 0;">
+<section id="neighbors" style="background:var(--bg2);padding:70px 0;">
   <div class="wrap">
     <div class="kicker" style="margin-bottom:10px;">TALK TO YOUR NEIGHBORS</div>
     <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 8px;">Meet people where they are</h2>
@@ -266,7 +267,7 @@ Thank you,
 </section>
 
 <!-- ===== 3-MINUTE COMMENT ===== -->
-<section class="wrap section">
+<section id="public-comment" class="wrap section">
   <div class="kicker" style="margin-bottom:10px;">READY-TO-USE STRUCTURE</div>
   <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 8px;">Your three-minute public comment</h2>
   <p class="muted" style="margin:0 0 28px;max-width:760px;">Most NC councils and commissions give each speaker about three minutes. Here's a structure that fits — fill in your own details and read it almost as-is.</p>
@@ -298,7 +299,7 @@ Thank you,
 </section>
 
 <!-- ===== REBUTTALS ===== -->
-<section style="background:var(--bg2);padding:70px 0;">
+<section id="rebuttals" style="background:var(--bg2);padding:70px 0;">
   <div class="wrap">
     <div class="kicker" style="margin-bottom:10px;">WHEN THEY PUSH BACK</div>
     <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 8px;">Answering the five most common defenses</h2>
@@ -330,7 +331,7 @@ Thank you,
 </section>
 
 <!-- ===== COMMUNITIES / RESOURCES ===== -->
-<section class="wrap section">
+<section id="resources" class="wrap section">
   <h2 style="font-size:28px;font-weight:900;text-transform:uppercase;margin:0 0 8px;">Communities &amp; resources</h2>
   <p class="muted" style="margin:0 0 24px;max-width:720px;">You're not alone — thousands of people are organizing, sharing FOIA results, and comparing notes. Plug in:</p>
 
@@ -362,10 +363,13 @@ Thank you,
 <footer class="footer wrap">
   <div class="dim">© 2026 DeFlock NC · Contact <a href="mailto:info@deflocknc.org">info@deflocknc.org</a> · Independent &amp; volunteer-run. Not affiliated with Flock Safety, Inc., or DeFlock.org.</div>
   <div class="soc">
-    <a href="https://x.com/DeFlockNC" target="_blank" rel="noopener">X @DeFlockNC</a>
-    <a href="contact.html">Contact</a>
+    <a href="news.html">News</a>
     <a href="near-you.html">Near You</a>
+    <a href="take-action.html">Take Action</a>
+    <a href="contact.html">Contact</a>
+    <a href="search.html">Search</a>
     <a href="https://maps.deflock.org/" target="_blank" rel="noopener">Camera Map</a>
+    <a href="https://x.com/DeFlockNC" target="_blank" rel="noopener">X @DeFlockNC</a>
   </div>
 </footer>
 
